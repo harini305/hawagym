@@ -1,0 +1,11 @@
+.taste-skill
+.vercel
+.env*
+docs
+source-assets
+original-assets
+scripts
+content-review.md
+public/images/*.jpg
+public/images/*.png
+!public/images/logo.png
