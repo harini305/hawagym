@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.taste-skill/
+public/images/*.jpg
+public/images/*.png
+!public/images/logo.png
